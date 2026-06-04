@@ -1,0 +1,13 @@
+services:
+  store-intelligence:
+    build: .
+    container_name: store_intelligence_system
+    ports:
+      - "8000:8000"
+      - "8501:8501"
+    volumes:
+      # Keep the SQLite database persistent on the host
+      - ./data:/app/data
+    restart: unless-stopped
+    environment:
+      - PORT=8000

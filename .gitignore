@@ -1,0 +1,35 @@
+# Video Files & Heavy Media
+*.mp4
+*.avi
+*.mov
+CCTV Footage*/
+CCTV Footage-20260529T160731Z-3-00144614ea/
+
+
+# SQLite Database Binaries & Datasets
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+*.xlsx
+
+# Python Caches & Environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+ENV/
+env/
+
+# IDEs & System Files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Test Caches
+.pytest_cache/
+.coverage
+htmlcov/
